@@ -1,0 +1,9 @@
+{
+  "n_failures": 1,
+  "failures": [
+    {
+      "arxiv_id": "2506.04519",
+      "status": "not_found"
+    }
+  ]
+}

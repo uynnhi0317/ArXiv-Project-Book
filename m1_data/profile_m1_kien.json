@@ -1,0 +1,14 @@
+{
+  "wall_seconds": 17295.891066464,
+  "n_papers": 5000,
+  "avg_seconds_per_paper": 10.5284500444258,
+  "avg_wall_seconds_per_paper": 3.4591782132928,
+  "peak_ram_mb": 277.3984375,
+  "avg_ram_mb": 213.2126994698483,
+  "n_ram_samples": 28282,
+  "n_sample_errors": 0,
+  "max_disk_mb": 3751.472047805786,
+  "final_disk_mb": 3751.472047805786,
+  "n_refs_total": 40855,
+  "n_refs_co_arxiv_id_total": 21682
+}

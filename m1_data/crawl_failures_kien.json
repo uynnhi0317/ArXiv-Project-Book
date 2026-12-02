@@ -1,0 +1,23 @@
+{
+  "n_failures": 2,
+  "failures": [
+    {
+      "arxiv_id": "2506.05219",
+      "version": 1,
+      "status": "error",
+      "reason": "html_response",
+      "url": "https://export.arxiv.org/src/2506.05219v1",
+      "attempts": 1,
+      "seconds": 3.18
+    },
+    {
+      "arxiv_id": "2506.05262",
+      "version": 1,
+      "status": "error",
+      "reason": "HTTP 429: 3 lan lien tiep khong tien trien (0 byte): https://export.arxiv.org/src/2506.05262v1",
+      "url": "https://export.arxiv.org/src/2506.05262v1",
+      "attempts": null,
+      "seconds": 32.74
+    }
+  ]
+}
