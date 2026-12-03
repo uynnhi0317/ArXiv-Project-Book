@@ -1,0 +1,25 @@
+{
+  "n_failures": 5,
+  "failures": [
+    {
+      "arxiv_id": "2502.18618",
+      "status": "not_found"
+    },
+    {
+      "arxiv_id": "2502.18956",
+      "status": "not_found"
+    },
+    {
+      "arxiv_id": "2502.19956",
+      "status": "failed"
+    },
+    {
+      "arxiv_id": "2502.20749",
+      "status": "not_found"
+    },
+    {
+      "arxiv_id": "2502.20828",
+      "status": "not_found"
+    }
+  ]
+}

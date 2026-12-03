@@ -1,0 +1,17 @@
+{
+  "n_failures": 3,
+  "failures": [
+    {
+      "arxiv_id": "2410.15246",
+      "status": "not_found"
+    },
+    {
+      "arxiv_id": "2410.15550",
+      "status": "not_found"
+    },
+    {
+      "arxiv_id": "2410.17002",
+      "status": "not_found"
+    }
+  ]
+}

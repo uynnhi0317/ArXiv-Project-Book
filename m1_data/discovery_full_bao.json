@@ -1,0 +1,850 @@
+{
+ "mode": "full",
+ "config": {
+  "mode": "full",
+  "ranges_file": null,
+  "fresh": false,
+  "id_start": "2503.16914",
+  "id_end": "2503.21913",
+  "n": 50,
+  "oai_n": 20,
+  "batch": 50,
+  "total_ids": 5000,
+  "repeats": 3,
+  "methods": "api,oai,kaggle",
+  "contact": "<email>",
+  "kaggle_json": "data/arxiv-metadata-oai-snapshot.json",
+  "kaggle_version": null,
+  "kaggle_snapshot_date": null,
+  "hash_kaggle": false,
+  "download_seconds": null,
+  "chunksize": 200000,
+  "ram_limit_mb": 6000,
+  "out": "data/raw/discovery_bao.jsonl",
+  "report": "reports/discovery_full_bao.json",
+  "patch_report": "discovery_patch_result.json",
+  "worker": null,
+  "ranges": [
+   [
+    "2503.16914",
+    "2503.21913"
+   ]
+  ]
+ },
+ "ranges": [
+  [
+   "2503.16914",
+   "2503.21913"
+  ]
+ ],
+ "environment": {
+  "run_utc": "2026-11-24 23:34:44",
+  "python": "3.13.18",
+  "platform": "Linux-6.6.159+-x86_64-with-glibc2.39",
+  "libs": {
+   "pandas": "2.2.3",
+   "sickle": "0.7.0",
+   "psutil": "5.9.5",
+   "requests": "2.32.4",
+   "feedparser": "6.0.14",
+   "kaggle": "2.0.2"
+  },
+  "git_commit": "013cae9",
+  "argv": [
+   "--mode",
+   "full",
+   "--contact",
+   "<email>",
+   "--kaggle-json",
+   "data/arxiv-metadata-oai-snapshot.json",
+   "--total-ids",
+   "5000",
+   "--out",
+   "data/raw/discovery_bao.jsonl",
+   "--report",
+   "reports/discovery_full_bao.json",
+   "--id-start",
+   "2503.16914",
+   "--id-end",
+   "2503.21913"
+  ],
+  "delay_s": 3.0,
+  "kaggle_file": {
+   "name": "arxiv-metadata-oai-snapshot.json",
+   "size_bytes": 5727486423,
+   "mtime_utc": "2026-11-24 23:32:33",
+   "dataset_version": null,
+   "snapshot_date": null,
+   "sha256": null
+  }
+ },
+ "timing_s": {
+  "kaggle_scan": 28.88,
+  "api_total": 359.57,
+  "write": 0.11,
+  "total_wall_end_to_end": 388.57,
+  "kaggle_download_given": null,
+  "total_incl_download": null
+ },
+ "ram_mb": {
+  "baseline_mb": 27.7,
+  "peak_after_kaggle_scan_mb": 81.6,
+  "peak_final_mb": 81.6,
+  "chunksize": 200000,
+  "limit_mb": 6000
+ },
+ "speed": {
+  "kaggle_read_mb_per_s": 198.3,
+  "kaggle_rows_in_range_per_s": 173.1,
+  "api_ids_per_s": 13.91,
+  "api_mean_request_s": 0.625,
+  "delay_between_requests_s": 3.0
+ },
+ "api_requests": {
+  "expected_batches": 100,
+  "actual_requests": 100,
+  "http_attempts": 100,
+  "seconds_stats": {
+   "mean": 0.62469,
+   "median": 0.4055,
+   "std": 0.6254851804879961,
+   "min": 0.3,
+   "max": 3.817,
+   "n": 100,
+   "ci95": 0.12259509537564724
+  },
+  "log": [
+   {
+    "pass": "lan 1",
+    "ids": 50,
+    "attempts": 1,
+    "entries": 50,
+    "seconds": 2.319
+   },
+   {
+    "pass": "lan 1",
+    "ids": 50,
+    "attempts": 1,
+    "entries": 50,
+    "seconds": 0.342
+   },
+   {
+    "pass": "lan 1",
+    "ids": 50,
+    "attempts": 1,
+    "entries": 50,
+    "seconds": 0.431
+   },
+   {
+    "pass": "lan 1",
+    "ids": 50,
+    "attempts": 1,
+    "entries": 50,
+    "seconds": 1.823
+   },
+   {
+    "pass": "lan 1",
+    "ids": 50,
+    "attempts": 1,
+    "entries": 50,
+    "seconds": 0.351
+   },
+   {
+    "pass": "lan 1",
+    "ids": 50,
+    "attempts": 1,
+    "entries": 50,
+    "seconds": 0.54
+   },
+   {
+    "pass": "lan 1",
+    "ids": 50,
+    "attempts": 1,
+    "entries": 50,
+    "seconds": 0.337
+   },
+   {
+    "pass": "lan 1",
+    "ids": 50,
+    "attempts": 1,
+    "entries": 50,
+    "seconds": 0.398
+   },
+   {
+    "pass": "lan 1",
+    "ids": 50,
+    "attempts": 1,
+    "entries": 50,
+    "seconds": 0.48
+   },
+   {
+    "pass": "lan 1",
+    "ids": 50,
+    "attempts": 1,
+    "entries": 50,
+    "seconds": 1.077
+   },
+   {
+    "pass": "lan 1",
+    "ids": 50,
+    "attempts": 1,
+    "entries": 50,
+    "seconds": 0.481
+   },
+   {
+    "pass": "lan 1",
+    "ids": 50,
+    "attempts": 1,
+    "entries": 50,
+    "seconds": 0.438
+   },
+   {
+    "pass": "lan 1",
+    "ids": 50,
+    "attempts": 1,
+    "entries": 50,
+    "seconds": 0.325
+   },
+   {
+    "pass": "lan 1",
+    "ids": 50,
+    "attempts": 1,
+    "entries": 50,
+    "seconds": 0.486
+   },
+   {
+    "pass": "lan 1",
+    "ids": 50,
+    "attempts": 1,
+    "entries": 50,
+    "seconds": 0.436
+   },
+   {
+    "pass": "lan 1",
+    "ids": 50,
+    "attempts": 1,
+    "entries": 50,
+    "seconds": 0.367
+   },
+   {
+    "pass": "lan 1",
+    "ids": 50,
+    "attempts": 1,
+    "entries": 50,
+    "seconds": 0.43
+   },
+   {
+    "pass": "lan 1",
+    "ids": 50,
+    "attempts": 1,
+    "entries": 50,
+    "seconds": 0.378
+   },
+   {
+    "pass": "lan 1",
+    "ids": 50,
+    "attempts": 1,
+    "entries": 50,
+    "seconds": 1.086
+   },
+   {
+    "pass": "lan 1",
+    "ids": 50,
+    "attempts": 1,
+    "entries": 50,
+    "seconds": 0.309
+   },
+   {
+    "pass": "lan 1",
+    "ids": 50,
+    "attempts": 1,
+    "entries": 50,
+    "seconds": 0.367
+   },
+   {
+    "pass": "lan 1",
+    "ids": 50,
+    "attempts": 1,
+    "entries": 50,
+    "seconds": 0.361
+   },
+   {
+    "pass": "lan 1",
+    "ids": 50,
+    "attempts": 1,
+    "entries": 50,
+    "seconds": 0.361
+   },
+   {
+    "pass": "lan 1",
+    "ids": 50,
+    "attempts": 1,
+    "entries": 50,
+    "seconds": 0.467
+   },
+   {
+    "pass": "lan 1",
+    "ids": 50,
+    "attempts": 1,
+    "entries": 50,
+    "seconds": 0.39
+   },
+   {
+    "pass": "lan 1",
+    "ids": 50,
+    "attempts": 1,
+    "entries": 50,
+    "seconds": 0.316
+   },
+   {
+    "pass": "lan 1",
+    "ids": 50,
+    "attempts": 1,
+    "entries": 50,
+    "seconds": 0.428
+   },
+   {
+    "pass": "lan 1",
+    "ids": 50,
+    "attempts": 1,
+    "entries": 50,
+    "seconds": 0.353
+   },
+   {
+    "pass": "lan 1",
+    "ids": 50,
+    "attempts": 1,
+    "entries": 50,
+    "seconds": 0.408
+   },
+   {
+    "pass": "lan 1",
+    "ids": 50,
+    "attempts": 1,
+    "entries": 50,
+    "seconds": 0.32
+   },
+   {
+    "pass": "lan 1",
+    "ids": 50,
+    "attempts": 1,
+    "entries": 50,
+    "seconds": 0.342
+   },
+   {
+    "pass": "lan 1",
+    "ids": 50,
+    "attempts": 1,
+    "entries": 50,
+    "seconds": 0.334
+   },
+   {
+    "pass": "lan 1",
+    "ids": 50,
+    "attempts": 1,
+    "entries": 50,
+    "seconds": 0.359
+   },
+   {
+    "pass": "lan 1",
+    "ids": 50,
+    "attempts": 1,
+    "entries": 50,
+    "seconds": 0.331
+   },
+   {
+    "pass": "lan 1",
+    "ids": 50,
+    "attempts": 1,
+    "entries": 50,
+    "seconds": 2.872
+   },
+   {
+    "pass": "lan 1",
+    "ids": 50,
+    "attempts": 1,
+    "entries": 50,
+    "seconds": 0.647
+   },
+   {
+    "pass": "lan 1",
+    "ids": 50,
+    "attempts": 1,
+    "entries": 50,
+    "seconds": 0.334
+   },
+   {
+    "pass": "lan 1",
+    "ids": 50,
+    "attempts": 1,
+    "entries": 50,
+    "seconds": 0.37
+   },
+   {
+    "pass": "lan 1",
+    "ids": 50,
+    "attempts": 1,
+    "entries": 50,
+    "seconds": 0.342
+   },
+   {
+    "pass": "lan 1",
+    "ids": 50,
+    "attempts": 1,
+    "entries": 50,
+    "seconds": 0.353
+   },
+   {
+    "pass": "lan 1",
+    "ids": 50,
+    "attempts": 1,
+    "entries": 50,
+    "seconds": 0.375
+   },
+   {
+    "pass": "lan 1",
+    "ids": 50,
+    "attempts": 1,
+    "entries": 50,
+    "seconds": 0.371
+   },
+   {
+    "pass": "lan 1",
+    "ids": 50,
+    "attempts": 1,
+    "entries": 50,
+    "seconds": 0.547
+   },
+   {
+    "pass": "lan 1",
+    "ids": 50,
+    "attempts": 1,
+    "entries": 50,
+    "seconds": 0.362
+   },
+   {
+    "pass": "lan 1",
+    "ids": 50,
+    "attempts": 1,
+    "entries": 50,
+    "seconds": 0.443
+   },
+   {
+    "pass": "lan 1",
+    "ids": 50,
+    "attempts": 1,
+    "entries": 50,
+    "seconds": 0.492
+   },
+   {
+    "pass": "lan 1",
+    "ids": 50,
+    "attempts": 1,
+    "entries": 50,
+    "seconds": 0.343
+   },
+   {
+    "pass": "lan 1",
+    "ids": 50,
+    "attempts": 1,
+    "entries": 50,
+    "seconds": 0.374
+   },
+   {
+    "pass": "lan 1",
+    "ids": 50,
+    "attempts": 1,
+    "entries": 50,
+    "seconds": 0.411
+   },
+   {
+    "pass": "lan 1",
+    "ids": 50,
+    "attempts": 1,
+    "entries": 50,
+    "seconds": 0.325
+   },
+   {
+    "pass": "lan 1",
+    "ids": 50,
+    "attempts": 1,
+    "entries": 50,
+    "seconds": 0.406
+   },
+   {
+    "pass": "lan 1",
+    "ids": 50,
+    "attempts": 1,
+    "entries": 50,
+    "seconds": 0.556
+   },
+   {
+    "pass": "lan 1",
+    "ids": 50,
+    "attempts": 1,
+    "entries": 50,
+    "seconds": 0.47
+   },
+   {
+    "pass": "lan 1",
+    "ids": 50,
+    "attempts": 1,
+    "entries": 50,
+    "seconds": 0.444
+   },
+   {
+    "pass": "lan 1",
+    "ids": 50,
+    "attempts": 1,
+    "entries": 50,
+    "seconds": 0.303
+   },
+   {
+    "pass": "lan 1",
+    "ids": 50,
+    "attempts": 1,
+    "entries": 50,
+    "seconds": 0.343
+   },
+   {
+    "pass": "lan 1",
+    "ids": 50,
+    "attempts": 1,
+    "entries": 50,
+    "seconds": 0.428
+   },
+   {
+    "pass": "lan 1",
+    "ids": 50,
+    "attempts": 1,
+    "entries": 50,
+    "seconds": 0.418
+   },
+   {
+    "pass": "lan 1",
+    "ids": 50,
+    "attempts": 1,
+    "entries": 50,
+    "seconds": 0.355
+   },
+   {
+    "pass": "lan 1",
+    "ids": 50,
+    "attempts": 1,
+    "entries": 50,
+    "seconds": 0.568
+   },
+   {
+    "pass": "lan 1",
+    "ids": 50,
+    "attempts": 1,
+    "entries": 50,
+    "seconds": 0.497
+   },
+   {
+    "pass": "lan 1",
+    "ids": 50,
+    "attempts": 1,
+    "entries": 50,
+    "seconds": 0.511
+   },
+   {
+    "pass": "lan 1",
+    "ids": 50,
+    "attempts": 1,
+    "entries": 50,
+    "seconds": 0.52
+   },
+   {
+    "pass": "lan 1",
+    "ids": 50,
+    "attempts": 1,
+    "entries": 50,
+    "seconds": 0.406
+   },
+   {
+    "pass": "lan 1",
+    "ids": 50,
+    "attempts": 1,
+    "entries": 50,
+    "seconds": 0.396
+   },
+   {
+    "pass": "lan 1",
+    "ids": 50,
+    "attempts": 1,
+    "entries": 50,
+    "seconds": 0.333
+   },
+   {
+    "pass": "lan 1",
+    "ids": 50,
+    "attempts": 1,
+    "entries": 50,
+    "seconds": 0.477
+   },
+   {
+    "pass": "lan 1",
+    "ids": 50,
+    "attempts": 1,
+    "entries": 50,
+    "seconds": 0.388
+   },
+   {
+    "pass": "lan 1",
+    "ids": 50,
+    "attempts": 1,
+    "entries": 50,
+    "seconds": 0.397
+   },
+   {
+    "pass": "lan 1",
+    "ids": 50,
+    "attempts": 1,
+    "entries": 50,
+    "seconds": 0.379
+   },
+   {
+    "pass": "lan 1",
+    "ids": 50,
+    "attempts": 1,
+    "entries": 50,
+    "seconds": 0.373
+   },
+   {
+    "pass": "lan 1",
+    "ids": 50,
+    "attempts": 1,
+    "entries": 50,
+    "seconds": 0.47
+   },
+   {
+    "pass": "lan 1",
+    "ids": 50,
+    "attempts": 1,
+    "entries": 50,
+    "seconds": 0.353
+   },
+   {
+    "pass": "lan 1",
+    "ids": 50,
+    "attempts": 1,
+    "entries": 50,
+    "seconds": 0.3
+   },
+   {
+    "pass": "lan 1",
+    "ids": 50,
+    "attempts": 1,
+    "entries": 50,
+    "seconds": 0.332
+   },
+   {
+    "pass": "lan 1",
+    "ids": 50,
+    "attempts": 1,
+    "entries": 50,
+    "seconds": 0.35
+   },
+   {
+    "pass": "lan 1",
+    "ids": 50,
+    "attempts": 1,
+    "entries": 50,
+    "seconds": 0.364
+   },
+   {
+    "pass": "lan 1",
+    "ids": 50,
+    "attempts": 1,
+    "entries": 50,
+    "seconds": 0.646
+   },
+   {
+    "pass": "lan 1",
+    "ids": 50,
+    "attempts": 1,
+    "entries": 50,
+    "seconds": 0.803
+   },
+   {
+    "pass": "lan 1",
+    "ids": 50,
+    "attempts": 1,
+    "entries": 50,
+    "seconds": 2.022
+   },
+   {
+    "pass": "lan 1",
+    "ids": 50,
+    "attempts": 1,
+    "entries": 50,
+    "seconds": 0.405
+   },
+   {
+    "pass": "lan 1",
+    "ids": 50,
+    "attempts": 1,
+    "entries": 50,
+    "seconds": 0.333
+   },
+   {
+    "pass": "lan 1",
+    "ids": 50,
+    "attempts": 1,
+    "entries": 50,
+    "seconds": 0.798
+   },
+   {
+    "pass": "lan 1",
+    "ids": 50,
+    "attempts": 1,
+    "entries": 50,
+    "seconds": 0.393
+   },
+   {
+    "pass": "lan 1",
+    "ids": 50,
+    "attempts": 1,
+    "entries": 50,
+    "seconds": 0.407
+   },
+   {
+    "pass": "lan 1",
+    "ids": 50,
+    "attempts": 1,
+    "entries": 50,
+    "seconds": 1.802
+   },
+   {
+    "pass": "lan 1",
+    "ids": 50,
+    "attempts": 1,
+    "entries": 50,
+    "seconds": 0.348
+   },
+   {
+    "pass": "lan 1",
+    "ids": 50,
+    "attempts": 1,
+    "entries": 50,
+    "seconds": 0.611
+   },
+   {
+    "pass": "lan 1",
+    "ids": 50,
+    "attempts": 1,
+    "entries": 50,
+    "seconds": 0.36
+   },
+   {
+    "pass": "lan 1",
+    "ids": 50,
+    "attempts": 1,
+    "entries": 50,
+    "seconds": 0.495
+   },
+   {
+    "pass": "lan 1",
+    "ids": 50,
+    "attempts": 1,
+    "entries": 50,
+    "seconds": 0.529
+   },
+   {
+    "pass": "lan 1",
+    "ids": 50,
+    "attempts": 1,
+    "entries": 50,
+    "seconds": 3.187
+   },
+   {
+    "pass": "lan 1",
+    "ids": 50,
+    "attempts": 1,
+    "entries": 50,
+    "seconds": 0.361
+   },
+   {
+    "pass": "lan 1",
+    "ids": 50,
+    "attempts": 1,
+    "entries": 50,
+    "seconds": 1.457
+   },
+   {
+    "pass": "lan 1",
+    "ids": 50,
+    "attempts": 1,
+    "entries": 50,
+    "seconds": 3.817
+   },
+   {
+    "pass": "lan 1",
+    "ids": 50,
+    "attempts": 1,
+    "entries": 50,
+    "seconds": 2.026
+   },
+   {
+    "pass": "lan 1",
+    "ids": 50,
+    "attempts": 1,
+    "entries": 50,
+    "seconds": 0.933
+   },
+   {
+    "pass": "lan 1",
+    "ids": 50,
+    "attempts": 1,
+    "entries": 50,
+    "seconds": 0.364
+   },
+   {
+    "pass": "lan 1",
+    "ids": 50,
+    "attempts": 1,
+    "entries": 50,
+    "seconds": 0.451
+   },
+   {
+    "pass": "lan 1",
+    "ids": 50,
+    "attempts": 1,
+    "entries": 50,
+    "seconds": 1.852
+   }
+  ]
+ },
+ "counts": {
+  "ids_in_range": 5000,
+  "in_kaggle": 5000,
+  "resumed_from_checkpoint": 0,
+  "fetched_this_run": 5000,
+  "written": 5000,
+  "missing_in_kaggle": 0,
+  "missing_in_api": 0
+ },
+ "check": {
+  "n_versions_mismatch_api_vs_kaggle": [
+   {
+    "id": "2503.20258",
+    "api": 2,
+    "kaggle": 1
+   },
+   {
+    "id": "2503.21101",
+    "api": 4,
+    "kaggle": 3
+   }
+  ],
+  "v1_date_mismatch_api_vs_kaggle": []
+ },
+ "missing_in_kaggle": [],
+ "missing_in_api": [],
+ "output": {
+  "path": "data/raw/discovery_bao.jsonl",
+  "sha256": "19c81a4cd5eed9d08768b4f24054fd6a9d567794683cfad52ff68e94c9e81eaa"
+ },
+ "warnings": []
+}
