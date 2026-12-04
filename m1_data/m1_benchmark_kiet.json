@@ -1,0 +1,20 @@
+{
+  "name": "kiet",
+  "n_sessions": 3,
+  "n_papers": 5000,
+  "discovery_time_sec": 415.67278503399996,
+  "crawl_success_rate": 0.9349,
+  "avg_size_before_kb": 9426.279377929688,
+  "avg_size_after_kb": 894.6259384765625,
+  "avg_refs_per_paper": 42.6852,
+  "ref_crawl_success_rate": 0.9994,
+  "wall_seconds_total": 30606.8,
+  "avg_wall_seconds_per_paper": 6.038225442993201,
+  "crawl_wall_seconds_from_log": 30336.4,
+  "seconds_per_paper_max": 123.86,
+  "peak_ram_mb": 149.23828125,
+  "avg_ram_mb": 126.11109226929828,
+  "max_disk_mb": 4512.889804840088,
+  "final_disk_mb": 4512.889804840088,
+  "kaggle_download_seconds": 86.2
+}

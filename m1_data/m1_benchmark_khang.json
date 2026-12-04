@@ -1,0 +1,20 @@
+{
+  "name": "khang",
+  "n_sessions": 3,
+  "n_papers": 5000,
+  "discovery_time_sec": 451.98,
+  "crawl_success_rate": 0.9153,
+  "avg_size_before_kb": 8236.131728710938,
+  "avg_size_after_kb": 620.1521486328126,
+  "avg_refs_per_paper": 34.397,
+  "ref_crawl_success_rate": 0.999,
+  "wall_seconds_total": 31585.1,
+  "avg_wall_seconds_per_paper": 6.22662,
+  "crawl_wall_seconds_from_log": 37688.6,
+  "seconds_per_paper_max": 270.13,
+  "peak_ram_mb": 129.30859375,
+  "avg_ram_mb": 108.60101325109659,
+  "max_disk_mb": 3166.103561401367,
+  "final_disk_mb": 3144.219476699829,
+  "kaggle_download_seconds": 93.9
+}

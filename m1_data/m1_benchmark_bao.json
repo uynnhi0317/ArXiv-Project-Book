@@ -1,0 +1,20 @@
+{
+  "name": "bao",
+  "n_sessions": 3,
+  "n_papers": 5000,
+  "discovery_time_sec": 389.160076182,
+  "crawl_success_rate": 0.9312,
+  "avg_size_before_kb": 9326.846370117188,
+  "avg_size_after_kb": 538.6184474609375,
+  "avg_refs_per_paper": 43.3755,
+  "ref_crawl_success_rate": 0.9874,
+  "wall_seconds_total": 29405.8,
+  "avg_wall_seconds_per_paper": 5.8033279847636,
+  "crawl_wall_seconds_from_log": 29205.1,
+  "seconds_per_paper_max": 78.59,
+  "peak_ram_mb": 146.8984375,
+  "avg_ram_mb": 137.06294921875,
+  "max_disk_mb": 2781.71702003479,
+  "final_disk_mb": 2776.5933866500854,
+  "kaggle_download_seconds": 76.2
+}

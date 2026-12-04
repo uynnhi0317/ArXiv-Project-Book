@@ -1,0 +1,20 @@
+{
+  "name": "nhi",
+  "n_sessions": 4,
+  "n_papers": 5000,
+  "discovery_time_sec": 407.61038974600007,
+  "crawl_success_rate": 0.9306,
+  "avg_size_before_kb": 9563.864344335938,
+  "avg_size_after_kb": 1068.5082896484375,
+  "avg_refs_per_paper": 43.6172,
+  "ref_crawl_success_rate": 0.999,
+  "wall_seconds_total": 39063.1,
+  "avg_wall_seconds_per_paper": 7.7310979220508,
+  "crawl_wall_seconds_from_log": 38470.0,
+  "seconds_per_paper_max": 299.47,
+  "peak_ram_mb": 144.73046875,
+  "avg_ram_mb": 128.545005253765,
+  "max_disk_mb": 5380.154044151306,
+  "final_disk_mb": 5366.386461257935,
+  "kaggle_download_seconds": 79.6
+}
