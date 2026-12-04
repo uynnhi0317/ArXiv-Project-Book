@@ -1,4 +1,14 @@
+# Jupyter Book and notebooks
 _build/
 .ipynb_checkpoints/
+
+# Python virtual environment and bytecode
+.venv/
 __pycache__/
+*.pyc
+*.pyo
+
+# OS metadata
 .DS_Store
+Thumbs.db
+Desktop.ini
